@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANII — Official Artiste Page</title>
+    <meta name="description"
+        content="Official page of Nigerian recording artiste Uwadia Daniel, professionally known as DANII. Stream Unorthodox – EP on Spotify and Ditto.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Subtle ambient grain & radial glow backdrop -->
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand-wordmark" aria-label="DANII Home">
+                DANII<span class="brand-dot" aria-hidden="true"></span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#music" class="nav-link">Music</a>
+                <a href="#story" class="nav-link">Biography</a>
+                <a href="#booking" class="nav-link">Connect</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://ditto.fm/unorthodox-danii" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-sm btn-accent">Listen Now</a>
+                <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+                    aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+            <nav class="mobile-nav" aria-label="Mobile Navigation">
+                <a href="#music" class="mobile-link">Music</a>
+                <a href="#story" class="mobile-link">Biography</a>
+                <a href="#booking" class="mobile-link">Connect</a>
+                <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-accent mobile-cta">Stream on Spotify</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="eyebrow">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        Nigerian Recording Artiste · Uwadia Daniel
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="title-display">DANII</span>
+                        <span class="title-serif">Soothing vocals <em>&amp;</em> infectious vibes.</span>
+                    </h1>
+
+                    <p class="hero-lead">
+                        UWADIA DANIEL professionally known as DANII, is a fast rising star in the music scene. With his
+                        soothing vocals and infectious vibes, DANII makes beautiful music and his diversity makes him
+                        stand out amongst his peers.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-primary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                            <span>Stream Unorthodox – EP</span>
+                        </a>
+                        <a href="https://ditto.fm/unorthodox-danii" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-ghost">Listen via Ditto</a>
+                    </div>
+
+                    <div class="platform-strip" aria-label="Official Streaming and Social Links">
+                        <span class="platform-label">Official Links</span>
+                        <div class="platform-links">
+                            <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                                rel="noopener noreferrer" class="platform-pill">Spotify</a>
+                            <a href="https://ditto.fm/unorthodox-danii" target="_blank" rel="noopener noreferrer"
+                                class="platform-pill">Ditto</a>
+                            <a href="https://www.instagram.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                                class="platform-pill">Instagram</a>
+                            <a href="https://x.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                                class="platform-pill">X</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="portrait-frame">
+                        <img src="images/danii-portrait.jpeg" alt="DANII portrait" class="portrait-img">
+                    </div>
+
+                    <!-- Floating Featured Release Card -->
+                    <div class="mini-player-card">
+                        <div class="mini-player-art">
+                            <img src="images/Unorthodox.jpeg" alt="Official cover artwork for Unorthodox – EP by DANII">
+                        </div>
+                        <div class="mini-player-meta">
+                            <span class="mini-kicker">Featured Release</span>
+                            <strong class="mini-track">Unorthodox – EP</strong>
+                            <span class="mini-sub">4 Tracks · Stream on Spotify</span>
+                        </div>
+                        <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                            rel="noopener noreferrer" class="icon-play-btn"
+                            aria-label="Stream Unorthodox – EP on Spotify">
+                            <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Music Catalogue -->
+        <section class="music-section section" id="music">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <p class="section-kicker">Discography</p>
+                        <h2 class="section-title">Music <em>Catalogue</em></h2>
+                    </div>
+                    <p class="section-subtitle">Choose Spotify or Apple Music below to stream directly on this page, or
+                        open any release on your preferred platform.</p>
+                </div>
+
+                <!-- Embedded Streaming Player Dock (Lazy-Loaded on Demand) -->
+                <div class="player-dock reveal" id="musicPlayerDock" aria-label="Embedded Music Player">
+                    <div class="player-dock-header">
+                        <div class="player-now-meta">
+                            <span class="player-kicker" id="playerKicker">In-Page Streamer · Unorthodox (EP)</span>
+                            <h3 class="player-now-title" id="playerTitle">Unorthodox — Full EP</h3>
+                            <p class="player-status" id="playerStatus">Select Spotify or Apple Music, or click any
+                                track or single below to load the official player.</p>
+                        </div>
+
+                        <div class="platform-switcher" role="group" aria-label="Choose streaming platform">
+                            <button type="button" class="platform-switch-btn is-active" data-platform="spotify"
+                                aria-pressed="true">Spotify</button>
+                            <button type="button" class="platform-switch-btn" data-platform="apple"
+                                aria-pressed="false">Apple Music</button>
+                        </div>
+                    </div>
+
+                    <div class="player-frame-wrap" id="playerFrameWrap">
+                        <div class="player-placeholder" id="playerPlaceholder">
+                            <p class="player-placeholder-text">Player loads only when requested to keep the page fast.
+                            </p>
+                            <button type="button" class="btn btn-primary btn-sm" id="loadPlayerBtn">
+                                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                                <span>Load Spotify Player</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="player-dock-footer">
+                        <span class="player-direct-label">Direct Links:</span>
+                        <div class="player-direct-links" id="playerDirectLinks">
+                            <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                                rel="noopener noreferrer" class="platform-pill" id="directSpotifyLink">Open on
+                                Spotify ↗</a>
+                            <a href="https://music.apple.com/au/album/unorthodox-ep/6840006149" target="_blank"
+                                rel="noopener noreferrer" class="platform-pill" id="directAppleLink">Open on Apple
+                                Music ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1. Featured EPs -->
+                <div class="catalogue-group">
+                    <div class="catalogue-header reveal">
+                        <div>
+                            <p class="section-kicker">01 · Projects</p>
+                            <h3 class="subsection-title">Featured EPs</h3>
+                        </div>
+                        <p class="catalogue-note">2 EPs · 2025–2026</p>
+                    </div>
+
+                    <div class="ep-stack">
+                        <!-- Unorthodox (2026) -->
+                        <article class="featured-release reveal" aria-labelledby="ep-unorthodox-title">
+                            <div class="album-stage">
+                                <div class="vinyl-disc" aria-hidden="true">
+                                    <div class="vinyl-label"></div>
+                                </div>
+                                <img src="images/Unorthodox.jpeg"
+                                    alt="Official cover artwork for Unorthodox – EP by DANII" class="album-cover">
+                            </div>
+
+                            <div class="album-details">
+                                <div class="album-meta-top">
+                                    <span class="badge">EP · 2026</span>
+                                    <span class="album-runtime">4 Tracks · DANII</span>
+                                </div>
+                                <h4 class="album-title" id="ep-unorthodox-title">Unorthodox</h4>
+                                <p class="album-desc">
+                                    Showcasing DANII’s soothing vocals, infectious vibes, and musical diversity across
+                                    four tracks. Play any track in the embedded player above or open on Spotify, Apple
+                                    Music, or Ditto.
+                                </p>
+
+                                <ul class="tracklist" aria-label="Unorthodox (2026) Tracklist">
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="Other Side" data-context="Unorthodox (2026) · Track 01"
+                                                data-kind="track" data-spotify-id="6qMoadaP8h9ed9w75DKkLE"
+                                                data-spotify-url="https://open.spotify.com/track/6qMoadaP8h9ed9w75DKkLE"
+                                                data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                                data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark"
+                                                data-apple-note="Individual Apple Music track link unavailable — playing full Unorthodox EP on Apple Music.">
+                                                <span class="track-num">01</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Other Side</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/6qMoadaP8h9ed9w75DKkLE"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="90's Baby" data-context="Unorthodox (2026) · Track 02"
+                                                data-kind="track" data-spotify-id="15tEIzJctbeptwYlYKXwdL"
+                                                data-spotify-url="https://open.spotify.com/track/15tEIzJctbeptwYlYKXwdL"
+                                                data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                                data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark"
+                                                data-apple-note="Individual Apple Music track link unavailable — playing full Unorthodox EP on Apple Music.">
+                                                <span class="track-num">02</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">90's Baby</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/15tEIzJctbeptwYlYKXwdL"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="What You Want" data-context="Unorthodox (2026) · Track 03"
+                                                data-kind="track" data-spotify-id="5LiUEYUAj1Aup9grcZDr7v"
+                                                data-spotify-url="https://open.spotify.com/track/5LiUEYUAj1Aup9grcZDr7v"
+                                                data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                                data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark"
+                                                data-apple-note="Individual Apple Music track link unavailable — playing full Unorthodox EP on Apple Music.">
+                                                <span class="track-num">03</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">What You Want</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/5LiUEYUAj1Aup9grcZDr7v"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger" data-title="Time"
+                                                data-context="Unorthodox (2026) · Track 04 (Also 2026 Single)"
+                                                data-kind="track" data-spotify-id="1OeqF30F8Jqy9v8SusENGM"
+                                                data-spotify-url="https://open.spotify.com/track/1OeqF30F8Jqy9v8SusENGM"
+                                                data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                                data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark"
+                                                data-apple-note="Individual Apple Music track link unavailable — playing full Unorthodox EP on Apple Music.">
+                                                <span class="track-num">04</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Time</span>
+                                                    <span class="track-tag">Also 2026 Single</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/1OeqF30F8Jqy9v8SusENGM"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+
+                                <div class="album-actions">
+                                    <button type="button" class="btn btn-primary btn-sm track-play-trigger"
+                                        data-title="Unorthodox — Full EP" data-context="Unorthodox · EP (2026)"
+                                        data-kind="album" data-spotify-id="473f4w8ZJTtQn3VvPDmy2e"
+                                        data-spotify-url="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e"
+                                        data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                        data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark">
+                                        Play EP Here
+                                    </button>
+                                    <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                                        rel="noopener noreferrer" class="btn btn-ghost btn-sm">Spotify ↗</a>
+                                    <a href="https://music.apple.com/au/album/unorthodox-ep/6840006149" target="_blank"
+                                        rel="noopener noreferrer" class="btn btn-ghost btn-sm">Apple Music ↗</a>
+                                    <a href="https://ditto.fm/unorthodox-danii" target="_blank"
+                                        rel="noopener noreferrer" class="btn btn-accent btn-sm">All Platforms
+                                        (Ditto)</a>
+                                    <button type="button" class="btn btn-ghost btn-sm" id="shareReleaseBtn">Copy Release
+                                        Link</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Badman (2025) -->
+                        <article class="featured-release reveal" aria-labelledby="ep-badman-title">
+                            <div class="album-stage">
+                                <div class="vinyl-disc" aria-hidden="true">
+                                    <div class="vinyl-label"></div>
+                                </div>
+                                <img src="images/badman.jpeg"
+                                    alt="Official cover artwork for Badman – EP by DANII" class="album-cover"
+                                    loading="lazy">
+                            </div>
+
+                            <div class="album-details">
+                                <div class="album-meta-top">
+                                    <span class="badge">EP · 2025</span>
+                                    <span class="album-runtime">5 Tracks · DANII</span>
+                                </div>
+                                <h4 class="album-title" id="ep-badman-title">Badman</h4>
+                                <p class="album-desc">
+                                    Five-track 2025 project bringing together standalone single releases <em>Dancefloor</em> (2024) and <em>Gbedu</em> (2025) alongside three EP originals.
+                                </p>
+
+                                <ul class="tracklist" aria-label="Badman (2025) Tracklist">
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="Bad Man" data-context="Badman (2025) · Track 01"
+                                                data-kind="track" data-spotify-id="2IL8i04oi9dsRxp7dLmIZh"
+                                                data-spotify-url="https://open.spotify.com/track/2IL8i04oi9dsRxp7dLmIZh"
+                                                data-apple-url="https://music.apple.com/ng/album/bad-man/1827522808?i=1827522812"
+                                                data-apple-embed="https://embed.music.apple.com/ng/album/bad-man/1827522808?i=1827522812&theme=dark">
+                                                <span class="track-num">01</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Bad Man</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/2IL8i04oi9dsRxp7dLmIZh"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                                <a href="https://music.apple.com/ng/album/bad-man/1827522808?i=1827522812"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Apple ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="All Over" data-context="Badman (2025) · Track 02"
+                                                data-kind="track" data-spotify-id="01vSytBbLdwXu0BobR5CvX"
+                                                data-spotify-url="https://open.spotify.com/track/01vSytBbLdwXu0BobR5CvX"
+                                                data-apple-url="https://music.apple.com/ng/album/all-over/1827522808?i=1827522815"
+                                                data-apple-embed="https://embed.music.apple.com/ng/album/all-over/1827522808?i=1827522815&theme=dark">
+                                                <span class="track-num">02</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">All Over</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/01vSytBbLdwXu0BobR5CvX"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                                <a href="https://music.apple.com/ng/album/all-over/1827522808?i=1827522815"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Apple ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="Dancefloor"
+                                                data-context="Badman (2025) · Track 03 (Also 2024 Single)"
+                                                data-kind="track" data-spotify-id="4mhyKaVIgeiYo7F281FxVy"
+                                                data-spotify-url="https://open.spotify.com/track/4mhyKaVIgeiYo7F281FxVy"
+                                                data-apple-url="https://music.apple.com/ng/album/dancefloor/1827522808?i=1827522817"
+                                                data-apple-embed="https://embed.music.apple.com/ng/album/dancefloor/1827522808?i=1827522817&theme=dark">
+                                                <span class="track-num">03</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Dancefloor</span>
+                                                    <span class="track-tag">Also 2024 Single</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/4mhyKaVIgeiYo7F281FxVy"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                                <a href="https://music.apple.com/ng/album/dancefloor/1827522808?i=1827522817"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Apple ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="Gbedu (feat. Elyjhay)"
+                                                data-context="Badman (2025) · Track 04 (Also 2025 Single)"
+                                                data-kind="track" data-spotify-id="521oJU5HADtiTRU0KS5iYU"
+                                                data-spotify-url="https://open.spotify.com/track/521oJU5HADtiTRU0KS5iYU"
+                                                data-apple-url="https://music.apple.com/ng/album/gbedu-feat-elyjhay/1827522808?i=1827522822"
+                                                data-apple-embed="https://embed.music.apple.com/ng/album/gbedu-feat-elyjhay/1827522808?i=1827522822&theme=dark">
+                                                <span class="track-num">04</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Gbedu (feat. Elyjhay)</span>
+                                                    <span class="track-tag">Also 2025 Single</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/521oJU5HADtiTRU0KS5iYU"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                                <a href="https://music.apple.com/ng/album/gbedu-feat-elyjhay/1827522808?i=1827522822"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Apple ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="track-row">
+                                        <div class="track-item-wrap">
+                                            <button type="button" class="track-btn track-play-trigger"
+                                                data-title="Proud" data-context="Badman (2025) · Track 05"
+                                                data-kind="track" data-spotify-id="1ZA42uO7Y1A5axoumY3T33"
+                                                data-spotify-url="https://open.spotify.com/track/1ZA42uO7Y1A5axoumY3T33"
+                                                data-apple-url="https://music.apple.com/ng/album/proud/1827522808?i=1827523040"
+                                                data-apple-embed="https://embed.music.apple.com/ng/album/proud/1827522808?i=1827523040&theme=dark">
+                                                <span class="track-num">05</span>
+                                                <span class="track-main">
+                                                    <span class="track-name">Proud</span>
+                                                </span>
+                                                <span class="track-play-pill">Play</span>
+                                            </button>
+                                            <div class="track-links">
+                                                <a href="https://open.spotify.com/track/1ZA42uO7Y1A5axoumY3T33"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Spotify ↗</a>
+                                                <a href="https://music.apple.com/ng/album/proud/1827522808?i=1827523040"
+                                                    target="_blank" rel="noopener noreferrer"
+                                                    class="track-ext-link">Apple ↗</a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+
+                                <div class="album-actions">
+                                    <button type="button" class="btn btn-primary btn-sm track-play-trigger"
+                                        data-title="Badman — Full EP" data-context="Badman · EP (2025)"
+                                        data-kind="album" data-spotify-id="4K8y1UPAfLNxMu7LTFMbWe"
+                                        data-spotify-url="https://open.spotify.com/album/4K8y1UPAfLNxMu7LTFMbWe"
+                                        data-apple-url="https://music.apple.com/ng/album/badman-ep/1827522808"
+                                        data-apple-embed="https://embed.music.apple.com/ng/album/badman-ep/1827522808?theme=dark">
+                                        Play EP Here
+                                    </button>
+                                    <a href="https://open.spotify.com/album/4K8y1UPAfLNxMu7LTFMbWe" target="_blank"
+                                        rel="noopener noreferrer" class="btn btn-ghost btn-sm">Spotify ↗</a>
+                                    <a href="https://music.apple.com/ng/album/badman-ep/1827522808" target="_blank"
+                                        rel="noopener noreferrer" class="btn btn-ghost btn-sm">Apple Music ↗</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 2. Singles -->
+                <div class="catalogue-group">
+                    <div class="catalogue-header singles-header reveal">
+                        <div>
+                            <p class="section-kicker">02 · Standalone Releases</p>
+                            <h3 class="subsection-title">Singles</h3>
+                        </div>
+                        <p class="catalogue-note">5 Singles · Newest First</p>
+                    </div>
+
+                    <div class="releases-grid">
+                        <article class="release-card reveal">
+                            <div class="release-cover-wrap">
+                                <img src="images/time.jpeg" alt="Official cover artwork for Time by DANII"
+                                    class="release-cover" loading="lazy">
+                                <button type="button" class="release-play-overlay track-play-trigger"
+                                    aria-label="Play Time in embedded player" data-title="Time"
+                                    data-context="2026 Single · Also on Unorthodox (2026)" data-kind="track"
+                                    data-spotify-id="1OeqF30F8Jqy9v8SusENGM"
+                                    data-spotify-url="https://open.spotify.com/track/1OeqF30F8Jqy9v8SusENGM"
+                                    data-apple-url="https://music.apple.com/au/album/unorthodox-ep/6840006149"
+                                    data-apple-embed="https://embed.music.apple.com/au/album/unorthodox-ep/6840006149?theme=dark"
+                                    data-apple-note="Standalone Apple Music single link unavailable — playing Unorthodox EP on Apple Music where Time appears.">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="release-info">
+                                <span class="release-tag">Single · 2026</span>
+                                <h4 class="release-name">Time</h4>
+                                <p class="release-sub">Standalone single · Also appears on <em>Unorthodox</em> (2026)</p>
+                                <div class="release-actions">
+                                    <a href="https://open.spotify.com/track/1OeqF30F8Jqy9v8SusENGM" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Spotify ↗</a>
+                                    <a href="https://music.apple.com/au/album/unorthodox-ep/6840006149" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Apple Music (EP) ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="release-card reveal">
+                            <div class="release-cover-wrap">
+                                <img src="images/gbedu.jpeg" alt="Official cover artwork for Gbedu by DANII"
+                                    class="release-cover" loading="lazy">
+                                <button type="button" class="release-play-overlay track-play-trigger"
+                                    aria-label="Play Gbedu in embedded player" data-title="Gbedu (feat. Elyjhay)"
+                                    data-context="2025 Standalone Single · Featured on Badman (2025)" data-kind="track"
+                                    data-spotify-id="4HXVXQsV5VMzwTVFfW3sEB"
+                                    data-spotify-url="https://open.spotify.com/album/3WIGooozYi2L1qfFG1hVUf"
+                                    data-apple-url="https://music.apple.com/ng/album/gbedu-feat-elyjhay-single/1794314166"
+                                    data-apple-embed="https://embed.music.apple.com/ng/album/gbedu-feat-elyjhay/1794314166?i=1794314406&theme=dark">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="release-info">
+                                <span class="release-tag">Single · 2025</span>
+                                <h4 class="release-name">Gbedu</h4>
+                                <p class="release-sub">Standalone single · Appears as <em>Gbedu (feat. Elyjhay)</em> on <em>Badman</em> (2025)</p>
+                                <div class="release-actions">
+                                    <a href="https://open.spotify.com/album/3WIGooozYi2L1qfFG1hVUf" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Spotify ↗</a>
+                                    <a href="https://music.apple.com/ng/album/gbedu-feat-elyjhay-single/1794314166"
+                                        target="_blank" rel="noopener noreferrer" class="release-ext-link">Apple
+                                        Music ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="release-card reveal">
+                            <div class="release-cover-wrap">
+                                <img src="images/dancefloor.jpeg" alt="Official cover artwork for Dancefloor by DANII"
+                                    class="release-cover" loading="lazy">
+                                <button type="button" class="release-play-overlay track-play-trigger"
+                                    aria-label="Play Dancefloor in embedded player" data-title="Dancefloor"
+                                    data-context="2024 Standalone Single · Also on Badman (2025)" data-kind="track"
+                                    data-spotify-id="3zHiraNBirVSQdDZOmMs4W"
+                                    data-spotify-url="https://open.spotify.com/album/7u0BG02VdFMM8hd2YKxv2E"
+                                    data-apple-url="https://music.apple.com/ng/album/dancefloor-single/1762643186"
+                                    data-apple-embed="https://embed.music.apple.com/ng/album/dancefloor/1762643186?i=1762643189&theme=dark">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="release-info">
+                                <span class="release-tag">Single · 2024</span>
+                                <h4 class="release-name">Dancefloor</h4>
+                                <p class="release-sub">Standalone single · Also appears on <em>Badman</em> (2025)</p>
+                                <div class="release-actions">
+                                    <a href="https://open.spotify.com/album/7u0BG02VdFMM8hd2YKxv2E" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Spotify ↗</a>
+                                    <a href="https://music.apple.com/ng/album/dancefloor-single/1762643186"
+                                        target="_blank" rel="noopener noreferrer" class="release-ext-link">Apple
+                                        Music ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="release-card reveal">
+                            <div class="release-cover-wrap">
+                                <img src="images/yourbody.jpeg" alt="Official cover artwork for Your Body by DANII"
+                                    class="release-cover" loading="lazy">
+                                <button type="button" class="release-play-overlay track-play-trigger"
+                                    aria-label="Play Your Body in embedded player" data-title="Your Body"
+                                    data-context="2022 Standalone Single" data-kind="track"
+                                    data-spotify-id="75gOdMjBAPpLoZ8Vnvx5ZK"
+                                    data-spotify-url="https://open.spotify.com/album/0pLS4eko1n0sMFMGPiDtjG"
+                                    data-apple-note="Your Body could not be verified on Apple Music — use the Spotify player or direct Spotify link.">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="release-info">
+                                <span class="release-tag">Single · 2022</span>
+                                <h4 class="release-name">Your Body</h4>
+                                <p class="release-sub">Standalone single</p>
+                                <div class="release-actions">
+                                    <a href="https://open.spotify.com/album/0pLS4eko1n0sMFMGPiDtjG" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Spotify ↗</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="release-card reveal">
+                            <div class="release-cover-wrap">
+                                <img src="images/slowdown.jpeg" alt="Official cover artwork for Slow Down by DANII"
+                                    class="release-cover" loading="lazy">
+                                <button type="button" class="release-play-overlay track-play-trigger"
+                                    aria-label="Play Slow Down in embedded player" data-title="Slow Down"
+                                    data-context="2022 Standalone Single" data-kind="track"
+                                    data-spotify-id="6m0QVnCUmkeLJZjbbmUOoG"
+                                    data-spotify-url="https://open.spotify.com/album/1RKtPQ14ixQIiTKV8iL6mn"
+                                    data-apple-url="https://music.apple.com/ng/album/slow-down-single/1661763103"
+                                    data-apple-embed="https://embed.music.apple.com/ng/album/slow-down/1661763103?i=1661763468&theme=dark">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="release-info">
+                                <span class="release-tag">Single · 2022</span>
+                                <h4 class="release-name">Slow Down</h4>
+                                <p class="release-sub">Standalone single</p>
+                                <div class="release-actions">
+                                    <a href="https://open.spotify.com/album/1RKtPQ14ixQIiTKV8iL6mn" target="_blank"
+                                        rel="noopener noreferrer" class="release-ext-link">Spotify ↗</a>
+                                    <a href="https://music.apple.com/ng/album/slow-down-single/1661763103"
+                                        target="_blank" rel="noopener noreferrer" class="release-ext-link">Apple
+                                        Music ↗</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biography & Artist Profile -->
+        <section class="story-section section" id="story">
+            <div class="container story-grid">
+                <div class="story-copy reveal">
+                    <p class="section-kicker">Biography</p>
+                    <h2 class="section-title">About <em>DANII</em></h2>
+                    <p class="story-text">
+                        UWADIA DANIEL professionally known as DANII, is a fast rising star in the music scene. With his
+                        soothing vocals and infectious vibes, DANII makes beautiful music and his diversity makes him
+                        stand out amongst his peers.
+                    </p>
+                </div>
+
+                <div class="press-grid reveal">
+                    <div class="press-card">
+                        <p class="press-quote">Uwadia Daniel — professionally known as DANII, a Nigerian recording
+                            artiste blending soothing vocals with infectious vibes.</p>
+                        <p class="press-source">Artist Profile</p>
+                    </div>
+
+                    <div class="press-card">
+                        <p class="press-quote">Unorthodox – EP: Featuring “Other Side”, “90's Baby”, “What You Want”,
+                            and “Time”.</p>
+                        <p class="press-source">Featured Release</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect & Official Channels -->
+        <section class="booking-section section" id="booking">
+            <div class="container booking-grid">
+                <div class="booking-info reveal">
+                    <p class="section-kicker">Connect</p>
+                    <h2 class="section-title">Follow <em>DANII</em></h2>
+                    <p class="booking-desc">
+                        Follow DANII for music updates, visuals, and new releases on his official social channels, or
+                        stream Unorthodox – EP directly.
+                    </p>
+
+                    <div class="contact-card">
+                        <span class="contact-label">Booking &amp; Press Inquiries</span>
+                        <div class="email-copy-row">
+                            <a href="mailto:comtactdanii@gmail.com?subject=Booking%20Inquiry%20for%20DANII"
+                                class="contact-email contact-email-link">comtactdanii@gmail.com</a>
+                            <a href="mailto:comtactdanii@gmail.com?subject=Booking%20Inquiry%20for%20DANII"
+                                class="btn btn-primary btn-sm booking-cta">Book DANII</a>
+                        </div>
+                    </div>
+
+                    <div class="social-links" aria-label="Social Media Links">
+                        <a href="https://www.instagram.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                            class="social-chip">Instagram (@heisdanii_)</a>
+                        <a href="https://x.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                            class="social-chip">X (@heisdanii_)</a>
+                    </div>
+                </div>
+
+                <div class="booking-form reveal">
+                    <div class="form-row">
+                        <span class="contact-label">Official Streaming &amp; Socials</span>
+                        <h3 class="subsection-title">Listen &amp; Connect</h3>
+                    </div>
+
+                    <a href="https://open.spotify.com/album/473f4w8ZJTtQn3VvPDmy2e" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-primary btn-full">
+                        Stream Unorthodox – EP on Spotify
+                    </a>
+
+                    <a href="https://ditto.fm/unorthodox-danii" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-accent btn-full">
+                        Open All Platforms via Ditto
+                    </a>
+
+                    <a href="https://www.instagram.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-ghost btn-full">
+                        Instagram — @heisdanii_
+                    </a>
+
+                    <a href="https://x.com/heisdanii_/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-ghost btn-full">
+                        X — @heisdanii_
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="brand-wordmark">DANII<span class="brand-dot" aria-hidden="true"></span></span>
+                <p class="footer-note">Official page for Uwadia Daniel (DANII) · Nigerian Recording Artiste.</p>
+            </div>
+            <a href="#top" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

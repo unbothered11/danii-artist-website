@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Velvet Static single artwork">
+  <defs>
+    <radialGradient id="crimsonSun" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#f09d6c"/>
+      <stop offset="45%" stop-color="#b8422f" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0c0a0d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#0d0a0d"/>
+  <rect width="600" height="600" fill="url(#crimsonSun)"/>
+  <circle cx="300" cy="252" r="108" fill="#d96045" fill-opacity="0.78"/>
+  <!-- Water reflection waves -->
+  <g stroke="#f4c79a" stroke-opacity="0.4" stroke-width="2" fill="none">
+    <path d="M 130 390 Q 300 375 470 390"/>
+    <path d="M 160 415 Q 300 402 440 415"/>
+    <path d="M 190 440 Q 300 430 410 440"/>
+    <path d="M 225 465 Q 300 458 375 465"/>
+  </g>
+  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#e8dfd1" stroke-opacity="0.12"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Glass Cathedral single artwork">
+  <defs>
+    <linearGradient id="shaft" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#f3dbb0" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#d4a359" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0a0b0e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="#0a0b0f"/>
+  <!-- Architectural arches -->
+  <path d="M 140 600 L 140 280 A 160 160 0 0 1 460 280 L 460 600 Z" fill="#13141a" stroke="#e8dfd1" stroke-opacity="0.16"/>
+  <path d="M 205 600 L 205 305 A 95 95 0 0 1 395 305 L 395 600 Z" fill="#090a0d" stroke="#d4a359" stroke-opacity="0.32"/>
+  <!-- Shaft of warm gold light -->
+  <polygon points="160,0 260,0 510,600 320,600" fill="url(#shaft)"/>
+  <circle cx="300" cy="220" r="24" fill="#f3dbb0" fill-opacity="0.65"/>
+  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#e8dfd1" stroke-opacity="0.12"/>
+</svg>
